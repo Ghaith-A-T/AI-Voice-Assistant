@@ -56,11 +56,9 @@ AI-Voice-Assistant/
 
 ## 🎥 Demo
 
-The demonstration video is available in:
+Click the link below to watch the demonstration video:
 
-```text
-demo/website-demo.mp4
-```
+👉 **[Watch Demo Video](demo/website-demo.mp4)**
 
 ---
 
